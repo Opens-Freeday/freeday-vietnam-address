@@ -1,3 +1,5 @@
+<img src=".wordpress-org/icon-256x256.png" width="96" height="96" alt="">
+
 # Freeday Vietnam Address
 
 Vietnam's official 34 provinces and cities and 3,321 wards, communes and special zones for WordPress and WooCommerce — a searchable ward picker, server-side validation and a read-only REST API, with no external requests.
