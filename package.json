@@ -1,0 +1,23 @@
+{
+  "name": "freeday-vietnam-address",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WordPress plugin: Vietnam's official provinces + wards/communes for WooCommerce addresses and a read-only REST API. No dependencies.",
+  "author": "Freeday Technology Teams",
+  "license": "GPL-2.0-or-later",
+  "type": "module",
+  "scripts": {
+    "data": "node tools/fetch-data.mjs",
+    "i18n": "node tools/i18n.mjs",
+    "package": "node tools/package.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/opens-freeday/freeday-vietnam-address.git"
+  },
+  "homepage": "https://opens.freedayos.com/freeday-vietnam-address/",
+  "bugs": {
+    "url": "https://github.com/opens-freeday/freeday-vietnam-address/issues",
+    "email": "opens@freedayos.com"
+  }
+}

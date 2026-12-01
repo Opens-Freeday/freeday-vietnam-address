@@ -1,0 +1,240 @@
+[
+ {
+  "code": "24",
+  "key": "BN",
+  "name": "Thành phố Bắc Ninh",
+  "short": "TP. Bắc Ninh",
+  "type": "city"
+ },
+ {
+  "code": "92",
+  "key": "CT",
+  "name": "Thành phố Cần Thơ",
+  "short": "TP. Cần Thơ",
+  "type": "city"
+ },
+ {
+  "code": "48",
+  "key": "DN",
+  "name": "Thành phố Đà Nẵng",
+  "short": "TP. Đà Nẵng",
+  "type": "city"
+ },
+ {
+  "code": "75",
+  "key": "DNA",
+  "name": "Thành phố Đồng Nai",
+  "short": "TP. Đồng Nai",
+  "type": "city"
+ },
+ {
+  "code": "01",
+  "key": "HN",
+  "name": "Thành phố Hà Nội",
+  "short": "TP. Hà Nội",
+  "type": "city"
+ },
+ {
+  "code": "31",
+  "key": "HP",
+  "name": "Thành phố Hải Phòng",
+  "short": "TP. Hải Phòng",
+  "type": "city"
+ },
+ {
+  "code": "79",
+  "key": "HCM",
+  "name": "Thành phố Hồ Chí Minh",
+  "short": "TP. Hồ Chí Minh",
+  "type": "city"
+ },
+ {
+  "code": "46",
+  "key": "HUE",
+  "name": "Thành phố Huế",
+  "short": "TP. Huế",
+  "type": "city"
+ },
+ {
+  "code": "22",
+  "key": "QN",
+  "name": "Thành phố Quảng Ninh",
+  "short": "TP. Quảng Ninh",
+  "type": "city"
+ },
+ {
+  "code": "91",
+  "key": "AG",
+  "name": "Tỉnh An Giang",
+  "short": "An Giang",
+  "type": "province"
+ },
+ {
+  "code": "96",
+  "key": "CM",
+  "name": "Tỉnh Cà Mau",
+  "short": "Cà Mau",
+  "type": "province"
+ },
+ {
+  "code": "04",
+  "key": "CB",
+  "name": "Tỉnh Cao Bằng",
+  "short": "Cao Bằng",
+  "type": "province"
+ },
+ {
+  "code": "66",
+  "key": "DLK",
+  "name": "Tỉnh Đắk Lắk",
+  "short": "Đắk Lắk",
+  "type": "province"
+ },
+ {
+  "code": "11",
+  "key": "DB",
+  "name": "Tỉnh Điện Biên",
+  "short": "Điện Biên",
+  "type": "province"
+ },
+ {
+  "code": "82",
+  "key": "DT",
+  "name": "Tỉnh Đồng Tháp",
+  "short": "Đồng Tháp",
+  "type": "province"
+ },
+ {
+  "code": "52",
+  "key": "GL",
+  "name": "Tỉnh Gia Lai",
+  "short": "Gia Lai",
+  "type": "province"
+ },
+ {
+  "code": "42",
+  "key": "HT",
+  "name": "Tỉnh Hà Tĩnh",
+  "short": "Hà Tĩnh",
+  "type": "province"
+ },
+ {
+  "code": "33",
+  "key": "HY",
+  "name": "Tỉnh Hưng Yên",
+  "short": "Hưng Yên",
+  "type": "province"
+ },
+ {
+  "code": "56",
+  "key": "KH",
+  "name": "Tỉnh Khánh Hòa",
+  "short": "Khánh Hòa",
+  "type": "province"
+ },
+ {
+  "code": "12",
+  "key": "LCH",
+  "name": "Tỉnh Lai Châu",
+  "short": "Lai Châu",
+  "type": "province"
+ },
+ {
+  "code": "20",
+  "key": "LS",
+  "name": "Tỉnh Lạng Sơn",
+  "short": "Lạng Sơn",
+  "type": "province"
+ },
+ {
+  "code": "15",
+  "key": "LCA",
+  "name": "Tỉnh Lào Cai",
+  "short": "Lào Cai",
+  "type": "province"
+ },
+ {
+  "code": "68",
+  "key": "LD",
+  "name": "Tỉnh Lâm Đồng",
+  "short": "Lâm Đồng",
+  "type": "province"
+ },
+ {
+  "code": "40",
+  "key": "NA",
+  "name": "Tỉnh Nghệ An",
+  "short": "Nghệ An",
+  "type": "province"
+ },
+ {
+  "code": "37",
+  "key": "NB",
+  "name": "Tỉnh Ninh Bình",
+  "short": "Ninh Bình",
+  "type": "province"
+ },
+ {
+  "code": "25",
+  "key": "PT",
+  "name": "Tỉnh Phú Thọ",
+  "short": "Phú Thọ",
+  "type": "province"
+ },
+ {
+  "code": "51",
+  "key": "QNG",
+  "name": "Tỉnh Quảng Ngãi",
+  "short": "Quảng Ngãi",
+  "type": "province"
+ },
+ {
+  "code": "44",
+  "key": "QT",
+  "name": "Tỉnh Quảng Trị",
+  "short": "Quảng Trị",
+  "type": "province"
+ },
+ {
+  "code": "14",
+  "key": "SL",
+  "name": "Tỉnh Sơn La",
+  "short": "Sơn La",
+  "type": "province"
+ },
+ {
+  "code": "80",
+  "key": "TN",
+  "name": "Tỉnh Tây Ninh",
+  "short": "Tây Ninh",
+  "type": "province"
+ },
+ {
+  "code": "19",
+  "key": "TNG",
+  "name": "Tỉnh Thái Nguyên",
+  "short": "Thái Nguyên",
+  "type": "province"
+ },
+ {
+  "code": "38",
+  "key": "TH",
+  "name": "Tỉnh Thanh Hóa",
+  "short": "Thanh Hóa",
+  "type": "province"
+ },
+ {
+  "code": "08",
+  "key": "TQ",
+  "name": "Tỉnh Tuyên Quang",
+  "short": "Tuyên Quang",
+  "type": "province"
+ },
+ {
+  "code": "86",
+  "key": "VL",
+  "name": "Tỉnh Vĩnh Long",
+  "short": "Vĩnh Long",
+  "type": "province"
+ }
+]

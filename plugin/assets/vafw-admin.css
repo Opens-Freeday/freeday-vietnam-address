@@ -1,0 +1,15 @@
+/* Freeday Vietnam Address — Settings → Vietnam Address. */
+.vafw-admin .vafw-table,
+.vafw-admin .vafw-note {
+	max-width: 820px;
+}
+.vafw-admin .vafw-table tbody th {
+	width: 200px;
+}
+.vafw-admin .vafw-code-col {
+	width: 120px;
+}
+.vafw-admin .vafw-endpoints {
+	list-style: disc;
+	padding-left: 1.5em;
+}

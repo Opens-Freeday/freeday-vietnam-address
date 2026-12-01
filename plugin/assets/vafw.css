@@ -1,0 +1,48 @@
+/* Freeday Vietnam Address — ward / commune list (fixed under the city input). */
+.vafw-list {
+	position: fixed;
+	z-index: 100000;
+	margin: 0;
+	padding: 4px 0;
+	list-style: none;
+	overflow-y: auto;
+	box-sizing: border-box;
+	background: #fff;
+	color: #1e1e1e;
+	border: 1px solid rgba(0, 0, 0, 0.18);
+	border-radius: 6px;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+	font: inherit;
+	font-size: 15px;
+	line-height: 1.35;
+}
+.vafw-list[hidden] {
+	display: none;
+}
+.vafw-list li {
+	margin: 0;
+	padding: 8px 12px;
+	cursor: pointer;
+}
+.vafw-list li:hover,
+.vafw-list li.is-active {
+	background: #f0f3f2;
+}
+.vafw-list li[aria-selected="true"] {
+	font-weight: 600;
+}
+.vafw-list li.vafw-msg {
+	color: #50575e;
+	cursor: default;
+}
+.vafw-list li.vafw-msg:hover {
+	background: none;
+}
+.vafw-hint {
+	margin: 4px 0 0;
+	font-size: 0.875em;
+	color: #cc1818;
+}
+input.vafw-invalid {
+	border-color: #cc1818 !important;
+}

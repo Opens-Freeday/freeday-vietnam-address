@@ -1,0 +1,22 @@
+{
+ "source": "Hệ thống danh mục đơn vị hành chính — Cục Thống kê, Bộ Tài chính",
+ "source_url": "https://danhmuchanhchinh.nso.gov.vn/",
+ "service": "https://danhmuchanhchinh.nso.gov.vn/DMDVHC.asmx",
+ "legal_basis": "Quyết định 19/2025/QĐ-TTg (Bảng danh mục và mã số các đơn vị hành chính Việt Nam) và các nghị quyết điều chỉnh sau đó",
+ "as_of": "2026-11-29",
+ "generated_at": "2026-11-29T12:21:35.998Z",
+ "provinces": 34,
+ "wards": 3321,
+ "ward_types": {
+  "Phường": 709,
+  "Xã": 2599,
+  "Đặc khu": 13
+ },
+ "normalised": [
+  "06325: \"xã Bắc Sơn\" → \"Xã Bắc Sơn\""
+ ],
+ "sha256": {
+  "DanhMucTinh": "f3fb4b3d5d04c6d7f8776ce756bcafed9340913d6cad36471a75aa8827a1202b",
+  "DanhMucPhuongXa": "0ff480b1febabf7d3ea2e2dede4af923fc79427a1c967043d541ce0dc4925013"
+ }
+}
