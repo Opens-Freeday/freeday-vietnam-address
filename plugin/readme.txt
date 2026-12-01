@@ -1,5 +1,5 @@
 === Freeday Vietnam Address ===
-Contributors: freedaytechnologyteams
+Contributors: opensfreeday
 Tags: vietnam, address, woocommerce, checkout, ward
 Requires at least: 6.5
 Tested up to: 7.1
