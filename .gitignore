@@ -3,3 +3,4 @@ source/
 node_modules/
 *.log
 .DS_Store
+i18n/wporg/*.l10n.php
