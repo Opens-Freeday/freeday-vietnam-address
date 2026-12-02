@@ -6,6 +6,7 @@ Vietnam's official 34 provinces and cities and 3,321 wards, communes and special
 
 Since 1 July 2025 Vietnam has a two-level administrative system: province → ward / commune, with no district level. This plugin follows that structure and ships the official list.
 
+- **WordPress.org:** https://wordpress.org/plugins/freeday-vietnam-address/
 - **Download:** [latest release](https://github.com/opens-freeday/freeday-vietnam-address/releases/latest) (`freeday-vietnam-address-<version>.zip`)
 - **Documentation:** https://opens.freedayos.com/docs/freeday-vietnam-address/
 - **Product page and live demo:** https://opens.freedayos.com/freeday-vietnam-address/
@@ -27,8 +28,8 @@ Since 1 July 2025 Vietnam has a two-level administrative system: province → wa
 
 ## Installation
 
-1. Download `freeday-vietnam-address-<version>.zip` from the [latest release](https://github.com/opens-freeday/freeday-vietnam-address/releases/latest).
-2. In WordPress, go to **Plugins → Add New → Upload Plugin**, choose the zip and click **Install Now**.
+1. In WordPress, go to **Plugins → Add New Plugin**, search for **Freeday Vietnam Address** and click **Install Now** — or run `wp plugin install freeday-vietnam-address --activate`.
+2. Without access to the directory: download `freeday-vietnam-address-<version>.zip` from the [latest release](https://github.com/opens-freeday/freeday-vietnam-address/releases/latest) and upload it in **Plugins → Add New Plugin → Upload Plugin**.
 3. Activate it. With WooCommerce, Vietnamese addresses use the new fields right away. Optional settings are in **Settings → Vietnam Address**.
 
 Use the release zip, not GitHub's "Download ZIP" button: the repository keeps the plugin in the `plugin/` folder next to the build tools.
