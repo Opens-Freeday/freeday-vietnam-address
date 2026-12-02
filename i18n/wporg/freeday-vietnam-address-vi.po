@@ -1,0 +1,217 @@
+# Vietnamese translation of Freeday Vietnam Address.
+# Copyright (C) Freeday Technology Teams.
+# This file is distributed under the same license as the Freeday Vietnam Address plugin (GPL-2.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: Freeday Vietnam Address 1.0.0\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: freeday-vietnam-address\n"
+
+#: includes/class-vafw-admin.php:33 includes/class-vafw-admin.php:135
+msgid "Freeday Vietnam Address"
+msgstr "Freeday Vietnam Address"
+
+#: includes/class-vafw-admin.php:33
+msgid "Vietnam Address"
+msgstr "Địa chỉ Việt Nam"
+
+#: includes/class-vafw-admin.php:75
+msgid "Settings"
+msgstr "Cài đặt"
+
+#: includes/class-vafw-admin.php:86
+msgid "Ward picker"
+msgstr "Danh sách phường/xã"
+
+#: includes/class-vafw-admin.php:86
+msgid "On checkout, cart and My Account, the ward / commune field opens a searchable list of the chosen province (typing without accents works)."
+msgstr "Ở trang thanh toán, giỏ hàng và Tài khoản, ô phường/xã mở danh sách có tìm kiếm của tỉnh/thành đã chọn (gõ không dấu vẫn tìm được)."
+
+#: includes/class-vafw-admin.php:87
+msgid "Require a valid ward"
+msgstr "Bắt buộc phường/xã hợp lệ"
+
+#: includes/class-vafw-admin.php:87
+msgid "A Vietnamese address is refused unless its ward / commune belongs to its province. Close spellings are corrected to the official name."
+msgstr "Không nhận địa chỉ Việt Nam nếu phường/xã không thuộc tỉnh/thành đã chọn. Tên gõ gần đúng được sửa thành tên chính thức."
+
+#: includes/class-vafw-admin.php:88
+msgid "Field order"
+msgstr "Thứ tự ô"
+
+#: includes/class-vafw-admin.php:88
+msgid "Country → province / city → ward / commune → house number and street."
+msgstr "Quốc gia → tỉnh/thành phố → phường/xã → số nhà, đường."
+
+#: includes/class-vafw-admin.php:89
+msgid "Hide postcode"
+msgstr "Ẩn mã bưu chính"
+
+#: includes/class-vafw-admin.php:89
+msgid "Vietnamese addresses rarely use one."
+msgstr "Địa chỉ ở Việt Nam hiếm khi dùng mã bưu chính."
+
+#: includes/class-vafw-admin.php:90 includes/class-vafw-admin.php:178
+msgid "REST API"
+msgstr "REST API"
+
+#: includes/class-vafw-admin.php:90
+msgid "Public read-only endpoints (freeday-vietnam-address/v1) so any form, theme or app can list provinces and wards."
+msgstr "Cổng dữ liệu công khai, chỉ đọc (freeday-vietnam-address/v1) để form, giao diện hay ứng dụng bất kỳ lấy danh sách tỉnh và phường/xã."
+
+#: includes/class-vafw-admin.php:99
+msgid "You are not allowed to do this."
+msgstr "Bạn không có quyền làm việc này."
+
+#: includes/class-vafw-admin.php:138
+msgid "Settings saved."
+msgstr "Đã lưu cài đặt."
+
+#: includes/class-vafw-admin.php:141
+msgid "WooCommerce is not active: the data is available to other plugins (vafw_provinces(), vafw_wards()) and through the REST API, but no address form uses it."
+msgstr "WooCommerce chưa bật: plugin khác vẫn dùng được dữ liệu (vafw_provinces(), vafw_wards()) và REST API, nhưng chưa có biểu mẫu địa chỉ nào dùng."
+
+#: includes/class-vafw-admin.php:143
+msgid "Another plugin handles the WooCommerce address fields (filter vafw_woocommerce_enabled), so the WooCommerce options below have no effect. Data, REST API and picker stay available."
+msgstr "Một plugin khác đang xử lý các ô địa chỉ WooCommerce (filter vafw_woocommerce_enabled), nên các tuỳ chọn WooCommerce dưới đây không có tác dụng. Dữ liệu, REST API và danh sách chọn vẫn dùng được."
+
+#: includes/class-vafw-admin.php:146
+msgid "Another plugin changes some of these options (filter vafw_settings): what is saved here may not be what is in use."
+msgstr "Một plugin khác đang thay đổi một số tuỳ chọn này (filter vafw_settings): giá trị lưu ở đây có thể không phải giá trị đang dùng."
+
+#: includes/class-vafw-admin.php:149
+msgid "Data set"
+msgstr "Bộ dữ liệu"
+
+#: includes/class-vafw-admin.php:151
+msgid "Source"
+msgstr "Nguồn"
+
+#: includes/class-vafw-admin.php:158
+msgid "Legal basis"
+msgstr "Căn cứ"
+
+#: includes/class-vafw-admin.php:159
+msgid "Valid as of"
+msgstr "Cập nhật đến ngày"
+
+#: includes/class-vafw-admin.php:160
+msgid "Provinces / cities"
+msgstr "Tỉnh / thành phố"
+
+#: includes/class-vafw-admin.php:161
+msgid "Wards / communes"
+msgstr "Phường / xã"
+
+#: includes/class-vafw-admin.php:163
+msgid "When the State changes administrative units, a plugin update brings the new list. Province keys (HCM, HN…) never change, so shipping zones and saved addresses keep working."
+msgstr "Khi Nhà nước thay đổi đơn vị hành chính, bản cập nhật plugin sẽ mang danh mục mới. Khoá tỉnh (HCM, HN…) không bao giờ đổi, nên vùng giao hàng và địa chỉ đã lưu vẫn dùng được."
+
+#: includes/class-vafw-admin.php:165
+msgid "Options"
+msgstr "Tuỳ chọn"
+
+#: includes/class-vafw-admin.php:185
+msgid "Look up a ward / commune"
+msgstr "Tra cứu phường / xã"
+
+#: includes/class-vafw-admin.php:186 includes/class-vafw-woocommerce.php:97
+msgid "Province / City"
+msgstr "Tỉnh / Thành phố"
+
+#: includes/class-vafw-admin.php:190 includes/class-vafw-admin.php:190
+msgid "Name or code…"
+msgstr "Tên hoặc mã…"
+
+#: includes/class-vafw-admin.php:192
+msgid "Code"
+msgstr "Mã"
+
+#: includes/class-vafw-admin.php:192
+msgid "Name"
+msgstr "Tên"
+
+#: includes/class-vafw-rest.php:104
+msgid "Unknown province: %s"
+msgstr "Không có tỉnh/thành: %s"
+
+#: includes/class-vafw-rest.php:158
+msgid "No single ward / commune of this province matches."
+msgstr "Không có đúng một phường/xã của tỉnh/thành này khớp."
+
+#: includes/class-vafw-rest.php:177
+msgid "Unknown ward / commune code."
+msgstr "Mã phường / xã không tồn tại."
+
+#: includes/class-vafw-woocommerce.php:108
+msgid "Ward / Commune"
+msgstr "Phường / Xã"
+
+#: includes/class-vafw-woocommerce.php:121
+msgid "House number, street"
+msgstr "Số nhà, tên đường"
+
+#: includes/class-vafw-woocommerce.php:122
+msgid "e.g. 12 Lê Lợi"
+msgstr "Ví dụ: 12 Lê Lợi"
+
+#: includes/class-vafw-woocommerce.php:200
+msgid "%1$s: “%2$s” is not a ward / commune of %3$s. Choose one from the list."
+msgstr "%1$s: “%2$s” không phải phường/xã của %3$s. Hãy chọn trong danh sách."
+
+#: includes/class-vafw-woocommerce.php:215
+msgid "Billing address"
+msgstr "Địa chỉ thanh toán"
+
+#: includes/class-vafw-woocommerce.php:215
+msgid "Shipping address"
+msgstr "Địa chỉ giao hàng"
+
+#: includes/class-vafw-woocommerce.php:367
+msgid "Ward / commune code:"
+msgstr "Mã phường/xã:"
+
+#: includes/class-vafw.php:88
+msgid "Choose a ward / commune from the list."
+msgstr "Hãy chọn phường/xã trong danh sách."
+
+#: includes/class-vafw.php:89
+msgid "No ward / commune matches. Check the province."
+msgstr "Không có phường/xã nào khớp. Kiểm tra lại tỉnh/thành."
+
+#: includes/class-vafw.php:90
+msgid "Choose the province / city first."
+msgstr "Hãy chọn tỉnh/thành phố trước."
+
+#: includes/class-vafw.php:91
+msgid "Wards and communes"
+msgstr "Danh sách phường, xã"
+
+#: includes/class-vafw.php:92
+msgid "Loading…"
+msgstr "Đang tải…"
+
+#: includes/class-vafw.php:130
+msgid "the older \"Vietnam Address Units\" plugin is active, so this plugin does not change the address fields. Deactivate \"Vietnam Address Units\": the province keys, saved addresses and its settings carry over."
+msgstr "plugin cũ \"Vietnam Address Units\" đang bật nên plugin này không thay đổi ô địa chỉ. Hãy tắt \"Vietnam Address Units\": khoá tỉnh, địa chỉ đã lưu và cài đặt của nó được giữ nguyên."
+
+#: freeday-vietnam-address.php (plugin header Description)
+msgid "Vietnam's official 34 provinces and 3,321 wards / communes for WooCommerce addresses: searchable ward picker, validation and a REST API."
+
+msgstr "Danh mục chính thức 34 tỉnh/thành và 3.321 phường/xã của Việt Nam cho địa chỉ WooCommerce: danh sách chọn có tìm kiếm, kiểm tra hợp lệ và REST API."
+
+#. Plugin URI of the plugin
+msgid "https://opens.freedayos.com/freeday-vietnam-address/"
+msgstr "https://opens.freedayos.com/freeday-vietnam-address/"
+
+#. Author of the plugin
+msgid "Freeday Technology Teams"
+msgstr "Freeday Technology Teams"
+
+#. Author URI of the plugin
+msgid "https://opens.freedayos.com/"
+msgstr "https://opens.freedayos.com/"

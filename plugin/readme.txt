@@ -85,6 +85,12 @@ Yes, on purpose: it only returns the public list of administrative units and nev
 
 Its settings (option `vafw_settings`) are removed. Addresses and ward codes already saved on orders and customers stay.
 
+== Screenshots ==
+
+1. Checkout: after choosing the province, typing a few letters (no accents needed) lists the official wards of that province.
+2. The same picker on a plain form from another plugin, filling in the official 5-digit ward code.
+3. A ward that does not belong to the chosen province is refused on the server, with a clear message.
+
 == Changelog ==
 
 = 1.0.0 =
