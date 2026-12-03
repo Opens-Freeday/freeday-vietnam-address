@@ -3,7 +3,7 @@
 # This file is distributed under the same license as the Freeday Vietnam Address plugin (GPL-2.0-or-later).
 msgid ""
 msgstr ""
-"Project-Id-Version: Freeday Vietnam Address 1.0.0\n"
+"Project-Id-Version: Freeday Vietnam Address 1.0.1\n"
 "Language: vi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -175,27 +175,27 @@ msgstr "Địa chỉ giao hàng"
 msgid "Ward / commune code:"
 msgstr "Mã phường/xã:"
 
-#: includes/class-vafw.php:88
+#: includes/class-vafw.php:87
 msgid "Choose a ward / commune from the list."
 msgstr "Hãy chọn phường/xã trong danh sách."
 
-#: includes/class-vafw.php:89
+#: includes/class-vafw.php:88
 msgid "No ward / commune matches. Check the province."
 msgstr "Không có phường/xã nào khớp. Kiểm tra lại tỉnh/thành."
 
-#: includes/class-vafw.php:90
+#: includes/class-vafw.php:89
 msgid "Choose the province / city first."
 msgstr "Hãy chọn tỉnh/thành phố trước."
 
-#: includes/class-vafw.php:91
+#: includes/class-vafw.php:90
 msgid "Wards and communes"
 msgstr "Danh sách phường, xã"
 
-#: includes/class-vafw.php:92
+#: includes/class-vafw.php:91
 msgid "Loading…"
 msgstr "Đang tải…"
 
-#: includes/class-vafw.php:130
+#: includes/class-vafw.php:129
 msgid "the older \"Vietnam Address Units\" plugin is active, so this plugin does not change the address fields. Deactivate \"Vietnam Address Units\": the province keys, saved addresses and its settings carry over."
 msgstr "plugin cũ \"Vietnam Address Units\" đang bật nên plugin này không thay đổi ô địa chỉ. Hãy tắt \"Vietnam Address Units\": khoá tỉnh, địa chỉ đã lưu và cài đặt của nó được giữ nguyên."
 

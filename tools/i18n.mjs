@@ -40,7 +40,7 @@ for (const field of ["Description"]) {
 }
 
 const po = (s) => '"' + s.replace(/\\/g, "\\\\").replace(/"/g, '\\"').replace(/\n/g, "\\n") + '"';
-mkdirSync(join(PLUGIN, "languages"), { recursive: true });
+mkdirSync(join(ROOT, "i18n", "wporg"), { recursive: true });
 const pot = [
   "# Copyright (C) Freeday Technology Teams.",
   "# This file is distributed under the same license as the Freeday Vietnam Address plugin (GPL-2.0-or-later).",
@@ -54,7 +54,7 @@ const pot = [
   "",
 ];
 for (const [id, refs] of strings) pot.push(`#: ${refs.join(" ")}`, `msgid ${po(id)}`, 'msgstr ""', "");
-writeFileSync(join(PLUGIN, "languages", `${DOMAIN}.pot`), pot.join("\n"));
+writeFileSync(join(ROOT, "i18n", "wporg", `${DOMAIN}.pot`), pot.join("\n"));
 
 const php = (s) => "'" + s.replace(/\\/g, "\\\\").replace(/'/g, "\\'") + "'";
 let missing = 0;
@@ -84,7 +84,7 @@ for (const f of readdirSync(I18N).filter((f) => f.endsWith(".json"))) {
     ");",
     "",
   ].join("\n");
-  writeFileSync(join(PLUGIN, "languages", `${DOMAIN}-${lang}.l10n.php`), out);
+  writeFileSync(join(ROOT, "i18n", "wporg", `${DOMAIN}-${lang}.l10n.php`), out);
   console.log(`✔ ${lang}: ${lines.length}/${strings.size} chuỗi`);
 }
 console.log(`✔ ${DOMAIN}.pot: ${strings.size} chuỗi`);

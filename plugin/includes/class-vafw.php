@@ -20,7 +20,6 @@ class VAFW {
 	 * Hook everything.
 	 */
 	public static function boot() {
-		add_action( 'init', array( __CLASS__, 'textdomain' ) );
 		add_action( 'before_woocommerce_init', array( __CLASS__, 'declare_wc_compat' ) );
 		add_action( 'plugins_loaded', array( __CLASS__, 'start' ), 20 );
 		add_action( 'rest_api_init', array( 'VAFW_REST', 'register' ) );
@@ -148,17 +147,6 @@ class VAFW {
 				add_option( self::OPTION, array_intersect_key( $old, self::defaults() ) );
 			}
 		}
-	}
-
-	/**
-	 * Bundled translations (languages/freeday-vietnam-address-<locale>.l10n.php).
-	 *
-	 * Kept on purpose until the Vietnamese language pack is approved on
-	 * translate.wordpress.org; remove it (and languages/) then.
-	 * Runs on init, as WordPress 6.7+ expects.
-	 */
-	public static function textdomain() {
-		load_plugin_textdomain( 'freeday-vietnam-address', false, dirname( plugin_basename( VAFW_FILE ) ) . '/languages' );
 	}
 
 	/**

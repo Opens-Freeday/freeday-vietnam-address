@@ -4,7 +4,7 @@ Tags: vietnam, address, woocommerce, checkout, ward
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -21,7 +21,7 @@ Since 1 July 2025 Vietnam has 34 provinces / cities and no district level. Freed
 * **Field order** country → province → ward → street; postcode hidden (both optional).
 * **REST API** (read-only, public): provinces, wards with search, lookup — for any form, theme or app.
 * No external requests: the data ships with the plugin.
-* English interface with a bundled Vietnamese translation.
+* English interface; the Vietnamese translation comes from translate.wordpress.org.
 
 = Data source and licence =
 
@@ -92,6 +92,9 @@ Its settings (option `vafw_settings`) are removed. Addresses and ward codes alre
 3. A ward that does not belong to the chosen province is refused on the server, with a clear message.
 
 == Changelog ==
+
+= 1.0.1 =
+* Translations now come from translate.wordpress.org language packs; the bundled languages folder and load_plugin_textdomain() are removed. No change to features or data.
 
 = 1.0.0 =
 * First release (continues "Vietnam Address Units" 1.0.0). Data valid as of 29/11/2026: 34 provinces / cities (9 centrally-run cities), 3,321 commune-level units (709 wards, 2,599 communes, 13 special zones).

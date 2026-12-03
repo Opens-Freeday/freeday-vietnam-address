@@ -1,6 +1,6 @@
 {
   "name": "freeday-vietnam-address",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "WordPress plugin: Vietnam's official provinces + wards/communes for WooCommerce addresses and a read-only REST API. No dependencies.",
   "author": "Freeday Technology Teams",

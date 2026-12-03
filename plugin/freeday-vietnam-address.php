@@ -3,7 +3,7 @@
  * Plugin Name:       Freeday Vietnam Address
  * Plugin URI:        https://opens.freedayos.com/freeday-vietnam-address/
  * Description:       Vietnam's official 34 provinces and 3,321 wards / communes for WooCommerce addresses: searchable ward picker, validation and a REST API.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author:            Freeday Technology Teams
@@ -11,7 +11,6 @@
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       freeday-vietnam-address
- * Domain Path:       /languages
  * WC requires at least: 8.0
  * WC tested up to:      11.3
  *
@@ -22,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'VAFW_VERSION', '1.0.0' );
+define( 'VAFW_VERSION', '1.0.1' );
 /*
  * Version of the public API below (functions, hooks, REST, picker attributes, meta keys).
  * Raised when something is added; nothing listed in readme.txt → "Developers" is removed
